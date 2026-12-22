@@ -1,0 +1,43 @@
+﻿
+<h1>Game</h1>
+
+<div class="container py-4">
+    <div class="d-flex justify-content-between align-items-center">
+        <h1>Rock-Paper-Scissors</h1>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <h4 class="card-title">You:</h4>
+                    <div class="display-1" id="user-img">❔</div>
+                    <select id="move-select" class="form-select"></select>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <h4 class="card-title">Computer:</h4>
+                    <div class="display-1" id="comp-img">❔</div>
+                    <div class="font-monospace text-break" >
+                        <div>HMAC: <span id="hmac"></span></div>
+                        <div>KEY: <span id="key"></span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="d-grid justify-content-center align-items-center gap-1">
+        <h4 id="result"></h4>
+        <div class="d-flex gap-2">
+            <button id="play" class="btn btn-success">Play</button>
+            <button id="verify" class="btn btn-primary">Verify</button>
+            <h4 id="verify-result"></h4>
+        </div>
+    </div>
+    
+</div>
+
+<script src="~/js/game.js"></script>
